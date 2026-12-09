@@ -3,10 +3,14 @@
 **scanning or attacking systems you do not own or have written permission to test is illegal, and this tool only monitors your own test folder.**
 
 ## Before Modification:
-<img width="597" height="439" alt="image" src="https://github.com/user-attachments/assets/449869f5-83e4-45d5-95b7-95c3a4477a93" />
+<img width="598" height="312" alt="image" src="https://github.com/user-attachments/assets/d6819c86-5f88-483d-abd7-30e4bccb95ef" />
+
 
 ## After Modification:
-<img width="597" height="404" alt="image" src="https://github.com/user-attachments/assets/0c47cd5c-2856-4164-bc50-8141de604b73" />
+<img width="595" height="333" alt="Screenshot From 2026-12-09 12-12-31" src="https://github.com/user-attachments/assets/3c4df127-1535-4901-a558-b6b67d210b9e" />
+
+## With sha1:
+<img width="598" height="312" alt="image" src="https://github.com/user-attachments/assets/3b6762c2-86da-4961-90c8-d12888d8163d" />
 
 ## Overview
 FileWatch is a simple file integrity monitoring tool built with Python.
@@ -26,7 +30,8 @@ cd FileWatch
 
 >> Usage
 ```
-python3 filewatch.py
+python3 filewatch.py -a sha256
+python3 filewatch.py -a sha1
 ```
 
 # Author 
