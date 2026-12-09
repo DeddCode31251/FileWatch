@@ -13,7 +13,7 @@ def hash_file(filename, algorithm="sha256"):
                 hasher.update(ch)
         return hasher.hexdigest()
     except OSError as err:
-        print(f"[!!] Cannot read {filename}, {error}")
+        print(f"[!!] Cannot read {filename}, {err}")
         return None
 
 def main():
@@ -26,6 +26,8 @@ def main():
         default="sha256",
         help="Hashing algorithm (sha1,sha256)"
     )
+
+    args = parser.parse_args()
     
     test_fold = Path(__file__).parent / "test_folder"
     if not test_fold.is_dir():
@@ -38,7 +40,7 @@ def main():
         file_hash = hash_file(file_path, args.algorithm)
 
         if file_hash is not None:
-            print(f"File: {file_path.name}\nAlgorithm: {args.algorithm.upper()}")
+            print(f"File: {file_path.name}\nAlgorithm: {args.algorithm.upper()}\nHash: {file_hash}")
 
 if __name__ == "__main__":
     main()
