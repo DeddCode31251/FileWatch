@@ -13,7 +13,7 @@ def hash_file(filename):
                 sha256.update(ch)
         return sha256.hexdigest()
     except OSError as err:
-        print(f"[!!] Cannot read {filename}, {error}")
+        print(f"[!!] Cannot read {filename}, {err}")
         return None
 
 def main():
